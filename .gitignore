@@ -1,8 +1,14 @@
 node_modules
 .wrangler
+.vercel
+.freebuff
 dist
+build
 api/**/*.js
 *.zip
+*.key
+*.pem
+*.p12
 .DS_Store
 *.log
 *.tsbuildinfo
